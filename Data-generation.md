@@ -2,14 +2,27 @@
 
 ```
 1. clone the repository
-2. git checkout dataGen-template
-3. make
-4. ./smallbrain5.0 gen <threads>
+2. make
 ```
 
-after 
+if make fails try, 
 ```
-./smallbrain5.0 gen 12
+make build=release
 ```
-there will be 12 .txt's in `/data`.
-These store all of the collected fens.
+after you can give multiple parameters to data generation
+```
+./smallbrain6.0 -gen -threads \<n> -book \<path/to/book> -tb \<path/to/tb> -depth \<d>
+```
+there will be n amount of .txt's in `./data`.
+
+The format is 
+```
+<fen> [<WDL>] <eval>
+```
+`WDL` <br>
+`1` if White wins <br>
+`0.5` for draws <br>
+`0` for Black wins
+
+`Eval` <br>
+Eval is always from Whites perspective.
