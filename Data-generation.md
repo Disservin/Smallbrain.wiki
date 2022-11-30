@@ -11,7 +11,7 @@ make build=release
 ```
 after you can give multiple parameters to data generation
 ```
-./smallbrain6.0 -gen -threads <n> -book <path/to/book> -tb <path/to/tb> -depth <d>
+./smallbrain -gen -threads <n> -book <path/to/book> -tb <path/to/tb> -depth <d>
 ```
 there will be n amount of .txt's in `./data`.
 
