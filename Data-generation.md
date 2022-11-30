@@ -5,7 +5,7 @@
 2. make
 ```
 
-if make fails try, 
+if make fails try: 
 ```
 make build=release
 ```
