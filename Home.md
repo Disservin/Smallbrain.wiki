@@ -1,4 +1,4 @@
 # Smallbrain
 
 ## Code Format
-Formatting is done with Microsoft Clang Format.
+Formatting is done with Microsoft Clang Format
