@@ -3,6 +3,6 @@
 ## Code Format
 Formatting is done with Microsoft Clang Format
 
-<code class=“discord“>
+<p class=“discord“>
 Hello
-</code>
+</p>
